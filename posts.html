@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="文章归档 — Lars 的技术博客文章列表。" />
+  <title>文章归档 — Lars.Dev</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="返回首页">
+        <span class="logo-bracket">&lt;</span><span class="logo-text">LARS<span class="logo-dot">.</span>DEV</span><span class="logo-bracket">/&gt;</span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="index.html" class="nav-link">首页</a>
+        <a href="posts.html" class="nav-link active">文章</a>
+        <a href="about.html" class="nav-link">关于</a>
+        <a href="https://github.com" class="nav-link nav-github" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="切换明暗主题" title="切换主题"><span class="theme-icon">◐</span></button>
+        <button class="menu-toggle" id="menuToggle" aria-label="打开菜单" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero section">
+      <div class="container reveal">
+        <span class="section-kicker">// ARCHIVE</span>
+        <h1 class="page-title">文章<span class="gradient-text">归档</span></h1>
+        <p class="page-subtitle">记录技术探索、踩坑经验与思考片段。共 <span id="totalPosts">0</span> 篇文章。</p>
+      </div>
+    </section>
+
+    <section class="section posts-section">
+      <div class="container">
+        <div class="filter-bar reveal">
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input type="search" id="searchInput" placeholder="搜索文章标题、摘要或标签..." aria-label="搜索文章" />
+          </div>
+          <div class="tag-filters" id="tagFilters" aria-label="按标签筛选"></div>
+        </div>
+
+        <div class="post-grid" id="allPosts"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <span>/(・◇・)\</span>
+          <p>没有找到匹配的文章，换个关键词试试。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-bracket">&lt;</span><span class="logo-text">LARS<span class="logo-dot">.</span>DEV</span><span class="logo-bracket">/&gt;</span>
+        <p>Coded with curiosity. Powered by coffee.</p>
+      </div>
+      <div class="footer-links"><a href="index.html">首页</a><a href="posts.html">文章</a><a href="about.html">关于</a><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></div>
+      <p class="copyright">© <span id="year"></span> Lars. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="返回顶部">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

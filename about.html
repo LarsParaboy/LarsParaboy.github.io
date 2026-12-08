@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="关于 Lars — 全栈开发者、技术写作者、终身学习者。" />
+  <title>关于我 — Lars.Dev</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="返回首页">
+        <span class="logo-bracket">&lt;</span><span class="logo-text">LARS<span class="logo-dot">.</span>DEV</span><span class="logo-bracket">/&gt;</span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="index.html" class="nav-link">首页</a>
+        <a href="posts.html" class="nav-link">文章</a>
+        <a href="about.html" class="nav-link active">关于</a>
+        <a href="https://github.com" class="nav-link nav-github" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="切换明暗主题" title="切换主题"><span class="theme-icon">◐</span></button>
+        <button class="menu-toggle" id="menuToggle" aria-label="打开菜单" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero section">
+      <div class="container reveal">
+        <span class="section-kicker">// ABOUT ME</span>
+        <h1 class="page-title">关于<span class="gradient-text">我</span></h1>
+        <p class="page-subtitle">你好，我是 Lars。一个对技术保持终身好奇的创造者。</p>
+      </div>
+    </section>
+
+    <section class="section about-section">
+      <div class="container about-grid">
+        <div class="profile-card reveal">
+          <div class="profile-glow" aria-hidden="true"></div>
+          <div class="avatar avatar-lg" aria-hidden="true">L</div>
+          <h2>Lars</h2>
+          <p class="profile-role">Full-stack Developer / Writer</p>
+          <div class="profile-tags"><span>TypeScript</span><span>React</span><span>Node.js</span><span>AI</span></div>
+          <div class="social-row">
+            <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+            <a href="mailto:hello@example.com" aria-label="Email">Email</a>
+            <a href="posts.html" aria-label="Blog">Blog</a>
+          </div>
+        </div>
+
+        <div class="about-text reveal">
+          <span class="section-kicker">// MY STORY</span>
+          <h2 class="section-title">代码之外，<span class="gradient-text">依然热爱</span></h2>
+          <p>我是一名全栈开发者，喜欢把复杂的想法变成简洁可用的产品。过去几年里，我在 Web 前端、后端架构和 DevOps 之间来回穿梭，也逐渐意识到：技术本身不是目的，解决问题、帮助他人才是。</p>
+          <p>这个博客是我记录思考的地方。写作逼迫我把模糊的直觉梳理成清晰的观点，也希望能给正在经历同样问题的你一点帮助。</p>
+          <p>工作之外，我喜欢摄影、机械键盘和一切带有发光二极管的东西。⚡</p>
+          <div class="skill-bars">
+            <div class="skill"><div class="skill-label"><span>前端工程 / React &amp; TypeScript</span><em>92%</em></div><div class="bar"><i style="--w:92%"></i></div></div>
+            <div class="skill"><div class="skill-label"><span>后端 &amp; 架构 / Node.js &amp; Go</span><em>85%</em></div><div class="bar"><i style="--w:85%"></i></div></div>
+            <div class="skill"><div class="skill-label"><span>DevOps &amp; 云服务</span><em>78%</em></div><div class="bar"><i style="--w:78%"></i></div></div>
+            <div class="skill"><div class="skill-label"><span>AI 应用开发</span><em>80%</em></div><div class="bar"><i style="--w:80%"></i></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section timeline-section">
+      <div class="container reveal">
+        <div class="section-heading"><div><span class="section-kicker">// TIMELINE</span><h2 class="section-title">成长<span class="gradient-text">轨迹</span></h2></div></div>
+        <div class="timeline">
+          <div class="timeline-item"><span class="timeline-year">2026</span><div class="timeline-content"><h3>持续探索中</h3><p>专注于 AI 原生应用与开发者体验，持续写作与开源贡献。</p></div></div>
+          <div class="timeline-item"><span class="timeline-year">2024</span><div class="timeline-content"><h3>全栈工程师</h3><p>负责核心产品的架构设计与前端体系建设，主导多个从 0 到 1 的项目。</p></div></div>
+          <div class="timeline-item"><span class="timeline-year">2022</span><div class="timeline-content"><h3>前端开发者</h3><p>深入 React 生态，开始写技术博客，在社区分享实践经验。</p></div></div>
+          <div class="timeline-item"><span class="timeline-year">2020</span><div class="timeline-content"><h3>第一行代码</h3><p>写下 Hello World，从此一发不可收拾。</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section">
+      <div class="container reveal">
+        <div class="cta-card">
+          <div class="cta-glow" aria-hidden="true"></div>
+          <span class="section-kicker">// SAY HELLO</span>
+          <h2>随时欢迎<span class="gradient-text">交流</span>。</h2>
+          <p>我的邮箱是 hello@example.com，通常会在 24 小时内回复。</p>
+          <a href="mailto:hello@example.com" class="btn btn-primary">给我发邮件 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><span class="logo-bracket">&lt;</span><span class="logo-text">LARS<span class="logo-dot">.</span>DEV</span><span class="logo-bracket">/&gt;</span><p>Coded with curiosity. Powered by coffee.</p></div>
+      <div class="footer-links"><a href="index.html">首页</a><a href="posts.html">文章</a><a href="about.html">关于</a><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></div>
+      <p class="copyright">© <span id="year"></span> Lars. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="返回顶部">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

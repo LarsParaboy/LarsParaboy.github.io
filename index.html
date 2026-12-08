@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lars 的个人博客 — 关于代码、设计与未来科技的思考记录。" />
+  <title>Lars.Dev — 科技风个人博客</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- 背景粒子画布 -->
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- 顶部导航 -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="返回首页">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-text">LARS<span class="logo-dot">.</span>DEV</span>
+        <span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="index.html" class="nav-link active">首页</a>
+        <a href="posts.html" class="nav-link">文章</a>
+        <a href="about.html" class="nav-link">关于</a>
+        <a href="https://github.com" class="nav-link nav-github" target="_blank" rel="noopener">
+          GitHub <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="切换明暗主题" title="切换主题">
+          <span class="theme-icon">◐</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="打开菜单" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero 区域 -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            AVAILABLE FOR COLLABORATION
+          </div>
+
+          <h1 class="hero-title">
+            <span class="title-line">你好，我是 Lars。</span>
+            <span class="title-line gradient-text">我用代码构建<span id="typed-text">未来</span><span class="cursor">|</span></span>
+          </h1>
+
+          <p class="hero-desc">
+            全栈开发者 / 技术写作者 / 终身学习者。<br />
+            在这里记录技术探索、架构思考与那些灵光一现的瞬间。
+          </p>
+
+          <div class="hero-cta">
+            <a href="posts.html" class="btn btn-primary">
+              <span>阅读文章</span><span aria-hidden="true">→</span>
+            </a>
+            <a href="about.html" class="btn btn-ghost">
+              <span>了解更多</span><span aria-hidden="true">⌁</span>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <strong data-count="42">0</strong><span>篇文章</span>
+            </div>
+            <div class="stat">
+              <strong data-count="18">0</strong><span>开源项目</span>
+            </div>
+            <div class="stat">
+              <strong data-count="128">0</strong><span>k GitHub Stars</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="代码示例展示">
+          <div class="code-window">
+            <div class="window-bar">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="window-title">~/lars/dev/future.ts</span>
+            </div>
+            <pre class="code-body"><code><span class="line-num">01</span> <span class="kw">import</span> { curiosity, coffee } <span class="kw">from</span> <span class="str">'@lars/core'</span>;
+<span class="line-num">02</span> <span class="kw">import</span> { buildSomethingGreat } <span class="kw">from</span> <span class="str">'./ideas'</span>;
+<span class="line-num">03</span>
+<span class="line-num">04</span> <span class="kw">const</span> <span class="var">developer</span> = {
+<span class="line-num">05</span>   name: <span class="str">'Lars'</span>,
+<span class="line-num">06</span>   passion: <span class="str">'technology'</span>,
+<span class="line-num">07</span>   status: <span class="str">'always learning'</span>,
+<span class="line-num">08</span> };
+<span class="line-num">09</span>
+<span class="line-num">10</span> <span class="kw">while</span> (coffee &gt; <span class="num">0</span>) {
+<span class="line-num">11</span>   buildSomethingGreat(developer);
+<span class="line-num">12</span>   curiosity.<span class="fn">levelUp</span>();
+<span class="line-num">13</span> }
+<span class="line-num">14</span>
+<span class="line-num">15</span> <span class="cmt">// keep shipping 🚀</span>
+<span class="line-num">16</span> <span class="cursor-blink">▊</span></code></pre>
+          </div>
+          <div class="floating-card card-a" aria-hidden="true">
+            <span class="mini-icon">⚡</span>
+            <div><strong>0.8s</strong><small>平均构建时间</small></div>
+          </div>
+          <div class="floating-card card-b" aria-hidden="true">
+            <span class="mini-icon">◈</span>
+            <div><strong>99.9%</strong><small>代码优雅指数</small></div>
+          </div>
+          <div class="visual-glow" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <a href="#featured" class="scroll-hint" aria-label="向下滚动">
+        <span class="mouse"><span class="wheel"></span></span>
+        <span>SCROLL TO EXPLORE</span>
+      </a>
+    </section>
+
+    <!-- 精选文章 -->
+    <section class="section featured" id="featured">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-kicker">// FEATURED POSTS</span>
+            <h2 class="section-title">最新<span class="gradient-text">文章</span></h2>
+          </div>
+          <a href="posts.html" class="text-link">查看全部文章 <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="post-grid" id="featuredPosts"></div>
+      </div>
+    </section>
+
+    <!-- 技术栈跑马灯 -->
+    <section class="stack-section">
+      <div class="stack-track" aria-label="常用技术栈">
+        <span>TypeScript</span><i>◆</i><span>React</span><i>◆</i><span>Next.js</span><i>◆</i><span>Node.js</span><i>◆</i><span>Python</span><i>◆</i><span>Go</span><i>◆</i><span>Docker</span><i>◆</i><span>AWS</span><i>◆</i><span>PostgreSQL</span><i>◆</i><span>Rust</span><i>◆</i>
+        <span>TypeScript</span><i>◆</i><span>React</span><i>◆</i><span>Next.js</span><i>◆</i><span>Node.js</span><i>◆</i><span>Python</span><i>◆</i><span>Go</span><i>◆</i><span>Docker</span><i>◆</i><span>AWS</span><i>◆</i><span>PostgreSQL</span><i>◆</i><span>Rust</span><i>◆</i>
+      </div>
+    </section>
+
+    <!-- 关于 / NOW -->
+    <section class="section about-preview">
+      <div class="container about-preview-grid">
+        <div class="reveal">
+          <span class="section-kicker">// NOW PLAYING</span>
+          <h2 class="section-title">此刻正在<span class="gradient-text">进行</span></h2>
+          <p class="about-lead">
+            我相信最好的代码是能被读懂的代码，最好的产品是让人感觉不到复杂性的产品。
+            目前正在探索 AI 与前端工程的交叉地带，并持续把踩过的坑写成文章。
+          </p>
+          <div class="now-list">
+            <div class="now-item"><span class="now-icon">🧠</span><div><strong>Researching</strong><small>LLM 应用架构与 RAG 系统</small></div></div>
+            <div class="now-item"><span class="now-icon">🛠️</span><div><strong>Building</strong><small>一个开源的个人知识管理工具</small></div></div>
+            <div class="now-item"><span class="now-icon">📖</span><div><strong>Reading</strong><small>《设计数据密集型应用》</small></div></div>
+          </div>
+        </div>
+        <div class="terminal-card reveal" aria-label="终端信息">
+          <div class="window-bar"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span><span class="window-title">bash — lars@dev</span></div>
+          <div class="terminal-body">
+            <p><span class="prompt">lars@dev:~$</span> whoami</p>
+            <p class="output">Lars — Full-stack Developer &amp; Writer</p>
+            <p><span class="prompt">lars@dev:~$</span> cat mission.txt</p>
+            <p class="output">持续学习，认真分享，保持好奇。</p>
+            <p class="output">用技术让生活变得更好一点点。</p>
+            <p><span class="prompt">lars@dev:~$</span> <span class="cursor-blink">▊</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta-section">
+      <div class="container reveal">
+        <div class="cta-card">
+          <div class="cta-glow" aria-hidden="true"></div>
+          <span class="section-kicker">// LET'S CONNECT</span>
+          <h2>有想法？一起<span class="gradient-text">聊聊</span>。</h2>
+          <p>无论是技术交流、项目合作，还是单纯想打个招呼，我都欢迎。</p>
+          <a href="mailto:hello@example.com" class="btn btn-primary">发送邮件 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-bracket">&lt;</span><span class="logo-text">LARS<span class="logo-dot">.</span>DEV</span><span class="logo-bracket">/&gt;</span>
+        <p>Coded with curiosity. Powered by coffee.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">首页</a><a href="posts.html">文章</a><a href="about.html">关于</a><a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="copyright">© <span id="year"></span> Lars. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="返回顶部">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
